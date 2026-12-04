@@ -1,0 +1,52 @@
+/* Cada seletor abaixo corresponde a uma classe usada no HTML. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #061625;
+  color: #eef7fc;
+  font-family: Arial, sans-serif;
+}
+.cartao {
+  width: 100%;
+  max-width: 620px;
+  padding: 40px;
+  border: 1px solid #294352;
+  border-radius: 24px;
+  background: #0c2030;
+}
+.foto {
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #55ffb1;
+}
+.etiqueta {
+  margin-top: 28px;
+  color: #55ffb1;
+  font-size: 14px;
+}
+h1 { font-size: 36px; line-height: 1.2; }
+h1 span { color: #35beff; }
+.bio { color: #b5cbd9; font-size: 18px; line-height: 1.7; }
+.botao {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 14px 20px;
+  border-radius: 8px;
+  background: #55ffb1;
+  color: #061625;
+  font-weight: bold;
+  text-decoration: none;
+}
+.botao:hover { background: #9affcf; }
+.botao:focus-visible { outline: 3px solid #35beff; outline-offset: 5px; }
+.aviso { margin-top: 28px; color: #9bb2c1; font-size: 14px; line-height: 1.6; }
+@media (max-width: 480px) {
+  .cartao { padding: 28px; }
+  h1 { font-size: 30px; }
+}
