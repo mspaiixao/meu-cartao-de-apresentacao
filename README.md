@@ -1,14 +1,13 @@
 # Meu Cartão de Apresentação
 ## Sobre o projeto
-Este projeto é um cartão de apresentação pessoal desenvolvido para praticar desenvolvimento web.
-## Objetivo
-Apresentar minhas informações pessoais e desenvolver meus conhecimentos em programação.
+Este projeto é um cartão de apresentação pessoal.
+Criei este projeto para aprender desenvolvimento web e apresentar minha informações
+[ver meu site]
+(https://projetopaiixao.vercel.app/)
 ## tecnologias utilizados
-HTML
-CSS3
-Git
-GitHub
+HTML: estrutura da página.
+CSS: aparência, cores e estilos da página.
 ## Como visualizar
-Abra o arquivo index.html no navegador
+Baixe os arquivos do projeto e Abra o arquivo index.html no navegador
 ## Autor
 Matheus Paixão
