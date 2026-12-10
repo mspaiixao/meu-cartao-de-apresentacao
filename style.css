@@ -6,8 +6,8 @@ body {
   display: grid;
   place-items: center;
   padding: 24px;
-  background: #061625;
-  color: #eef7fc;
+  background: #EAF4FF;
+  color: #102A43;
   font-family: Arial, sans-serif;
 }
 .cartao {
@@ -16,7 +16,7 @@ body {
   padding: 40px;
   border: 1px solid #294352;
   border-radius: 24px;
-  background: #0c2030;
+  background: #FFFFFF;
 }
 .foto {
   width: 144px;
@@ -27,23 +27,23 @@ body {
 }
 .etiqueta {
   margin-top: 28px;
-  color: #55ffb1;
+  color: #075985;
   font-size: 14px;
 }
 h1 { font-size: 36px; line-height: 1.2; }
-h1 span { color: #35beff; }
-.bio { color: #b5cbd9; font-size: 18px; line-height: 1.7; }
+h1 span { color: #075985; }
+.bio { color: #334155; font-size: 18px; line-height: 1.7; }
 .botao {
   display: inline-block;
   margin-top: 16px;
   padding: 14px 20px;
   border-radius: 8px;
-  background: #55ffb1;
-  color: #061625;
+  background: #087F5B;
+  color: #FFFFFF;
   font-weight: bold;
   text-decoration: none;
 }
-.botao:hover { background: #9affcf; }
+.botao:hover { background: #065F46; }
 .botao:focus-visible { outline: 3px solid #35beff; outline-offset: 5px; }
 .aviso { margin-top: 28px; color: #9bb2c1; font-size: 14px; line-height: 1.6; }
 @media (max-width: 480px) {
