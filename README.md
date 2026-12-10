@@ -3,7 +3,7 @@
 Este projeto é um cartão de apresentação pessoal desenvolvido para praticar desenvolvimento web.
 ## Objetivo
 Apresentar minhas informações pessoais e desenvolver meus conhecimentos em programação.
-##tecnologias utilizados
+## tecnologias utilizados
 - HTML
 - CSS3
 - Git
