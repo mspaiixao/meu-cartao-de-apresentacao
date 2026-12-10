@@ -54,5 +54,5 @@ h1 span { color: #075985; }
 }
 .acoes { display: flex;
         gap: 12px;
-        flex-wrap;
+        flex-wrap: wrap;
        }
