@@ -8,3 +8,11 @@ botao.addEventListener("click", () => {
     ? "Ver meu aprendizado"
     : "Ocultar meu aprendizado";
 });
+const enderecoDoSite = 'https://projetopaiixao.vercel.app/';
+const imagemQrCode = document.getElementById('qr-site');
+
+const enderecoDaApi =
+  'https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=' +
+  encodeURIComponent(enderecoDoSite);
+
+imagemQrCode.src = enderecoDaApi;
