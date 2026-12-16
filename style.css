@@ -56,3 +56,20 @@ h1 span { color: #075985; }
         gap: 12px;
         flex-wrap: wrap;
        }
+.qr-site {
+  margin-top: 32px;
+  padding: 24px;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.qr-code {
+  display: block;
+  width: min(220px, 100%);
+  height: auto;
+  margin: 16px auto;
+  padding: 12px;
+  background: #ffffff;
+  border-radius: 12px;
+}
